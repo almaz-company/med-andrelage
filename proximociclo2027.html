@@ -620,6 +620,54 @@ h2 em,h1 em{font-style:italic;font-weight:300;color:var(--gold)}
 .gmn .lgd{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;margin-top:16px;font-size:13.5px;color:var(--slate)}
 .gmn .lgd i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:7px;vertical-align:0}
 .gmn p b{color:var(--navy)}
+
+/* sumário */
+.sm-grid{position:absolute;left:130px;right:130px;top:330px;display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:column;grid-template-rows:repeat(7,1fr);gap:12px 40px;height:620px}
+.sm-i{all:unset;cursor:pointer;display:grid;grid-template-columns:64px 1fr 40px;align-items:center;gap:14px;padding:0 22px;border-radius:16px;border:1px solid var(--sand);background:#fff;font-family:Poppins,sans-serif;color:var(--navy);transition:background .35s,transform .35s var(--expo),border-color .35s}
+.sm-i .n{font-size:30px;font-weight:200;color:var(--gold)}
+.sm-i .tx b{display:block;font-size:21px;font-weight:600}
+.sm-i .tx small{display:block;font-size:15px;color:var(--slate);margin-top:2px}
+.sm-i .ar{font-size:22px;color:var(--gold);opacity:0;transform:translateX(-8px);transition:all .35s var(--expo)}
+.sm-i:hover{background:var(--navy);color:var(--cream);border-color:var(--navy);transform:translateX(6px)}
+.sm-i:hover .tx small{color:rgba(250,247,240,.7)}
+.sm-i:hover .ar{opacity:1;transform:none}
+/* controles */
+#tools{position:fixed;right:22px;bottom:20px;z-index:30;display:flex;gap:8px}
+#tools button{all:unset;cursor:pointer;font:600 12px Poppins,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:11px 16px;border-radius:999px;background:rgba(250,247,240,.85);color:var(--navy);border:1px solid rgba(197,163,100,.6);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:flex;align-items:center;gap:8px;transition:background .3s,color .3s}
+#tools button:hover{background:var(--gold);color:var(--navy)}
+body.dark #tools button{background:rgba(13,28,43,.75);color:var(--cream)}
+body.dark #tools button:hover{background:var(--gold);color:var(--navy)}
+#tools svg{width:15px;height:15px}
+#dots{top:46%}
+/* impressão / PDF */
+@page{size:1920px 1080px;margin:0}
+@media print{
+  html,body{overflow:visible!important;height:auto!important;background:#FAF7F0!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #bg,#grain,#vignette,#wipe,#dots,#tools,#hud{display:none!important}
+  #stage{position:static!important;transform:none!important;width:1920px!important;height:auto!important;left:0!important;top:0!important}
+  .slide{position:relative!important;visibility:visible!important;width:1920px;height:1080px;break-after:page;page-break-after:always;background:#FAF7F0}
+  .slide.dk{background:radial-gradient(ellipse at 50% 35%,#1B3147,#0D1C2B 70%)}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  [data-a]{opacity:1!important;transform:none!important;clip-path:none!important;filter:none!important}
+  .wi{transform:none!important}
+  .draw{stroke-dashoffset:0!important}
+  #s1 .cart{stroke-dashoffset:0!important}
+  #s1 .panel{clip-path:polygon(14% 0,100% 0,100% 100%,0 100%)!important}
+  #s1 h1 .sm em{background-size:100% 100%!important}
+  .bk .sw span{transform:none!important}
+  .nx .mm .pr{width:100%!important}
+  .ticker .tr{transform:none!important}
+  .phud{display:block!important}
+}
+.phud{display:none;position:absolute;inset:0;pointer-events:none;z-index:20}
+.r-obj,.kpi,.ig,.lr,.sr,.nx,.why,.ops,.dl{grid-auto-rows:1fr}
+.r-obj .o,.sr .s,.nx .mm,.why .w2,.lr .x,.kpi .k,.ig .k{min-height:0}
+.md{align-items:stretch}.md .jun,.md .dez{display:flex;flex-direction:column}.md .dez .budget{margin-top:auto}
+.pg{display:flex;flex-direction:column;justify-content:space-between}
+.ga{justify-content:space-between}.ga .k{flex:1;align-items:center}
+.r-obj .o{justify-content:space-between}.r-obj .o p{margin-top:auto}
+#hud .hfoot span:last-child{visibility:hidden}
+.gmn{display:flex;flex-direction:column;justify-content:space-between}
 </style>
 </head>
 <body>
@@ -695,6 +743,15 @@ h2 em,h1 em{font-style:italic;font-weight:300;color:var(--gold)}
       <div class="pmeta"><b>Orthobolics</b><span>Movimento · Performance · Longevidade</span></div>
     </div>
 
+  </section>
+
+  <!-- SUMÁRIO -->
+  <section class="slide" id="ssum" data-theme="light" data-mode="flow" data-label="Sumário">
+    <div class="pad">
+      <span class="eyebrow" data-a="fade">Sumário</span>
+      <h2 class="split" style="--base:.1s;margin-top:24px">O que você vai ver <em>neste relatório.</em></h2>
+    </div>
+    <div class="sm-grid"><button class="sm-i" data-go="3" data-a="up" style="--d:0.35s"><span class="n">03</span><span class="tx"><b>Ponto de partida</b><small>Por que o Dr. André chamou a AlmazMED</small></span><span class="ar">→</span></button><button class="sm-i" data-go="4" data-a="up" style="--d:0.40s"><span class="n">04</span><span class="tx"><b>2026 em números</b><small>Os oito números do ano</small></span><span class="ar">→</span></button><button class="sm-i" data-go="5" data-a="up" style="--d:0.45s"><span class="n">05</span><span class="tx"><b>Linha do tempo</b><small>O que aconteceu mês a mês</small></span><span class="ar">→</span></button><button class="sm-i" data-go="6" data-a="up" style="--d:0.50s"><span class="n">06</span><span class="tx"><b>Marca</b><small>Identidade e método Orthobolics</small></span><span class="ar">→</span></button><button class="sm-i" data-go="7" data-a="up" style="--d:0.55s"><span class="n">07</span><span class="tx"><b>Conteúdo</b><small>109 conteúdos produzidos</small></span><span class="ar">→</span></button><button class="sm-i" data-go="8" data-a="up" style="--d:0.60s"><span class="n">08</span><span class="tx"><b>Instagram</b><small>Alcance, interações e pontos de atenção</small></span><span class="ar">→</span></button><button class="sm-i" data-go="9" data-a="up" style="--d:0.65s"><span class="n">09</span><span class="tx"><b>Site e blog</b><small>Visitas e páginas mais vistas</small></span><span class="ar">→</span></button><button class="sm-i" data-go="10" data-a="up" style="--d:0.70s"><span class="n">10</span><span class="tx"><b>Mídia paga</b><small>Campanhas de alcance de junho e dezembro</small></span><span class="ar">→</span></button><button class="sm-i" data-go="11" data-a="up" style="--d:0.75s"><span class="n">11</span><span class="tx"><b>Atendimento e Google</b><small>Registro de contatos e Google Meu Negócio</small></span><span class="ar">→</span></button><button class="sm-i" data-go="12" data-a="up" style="--d:0.80s"><span class="n">12</span><span class="tx"><b>Aprendizados</b><small>O que o ano nos mostrou</small></span><span class="ar">→</span></button><button class="sm-i" data-go="13" data-a="up" style="--d:0.85s"><span class="n">13</span><span class="tx"><b>Decisões das reuniões</b><small>O que já está combinado</small></span><span class="ar">→</span></button><button class="sm-i" data-go="14" data-a="up" style="--d:0.90s"><span class="n">14</span><span class="tx"><b>Próximos meses</b><small>Plano de janeiro a março de 2027</small></span><span class="ar">→</span></button><button class="sm-i" data-go="15" data-a="up" style="--d:0.95s"><span class="n">15</span><span class="tx"><b>Pautas planejadas</b><small>Calendário editorial até fevereiro</small></span><span class="ar">→</span></button><button class="sm-i" data-go="16" data-a="up" style="--d:1.00s"><span class="n">16</span><span class="tx"><b>Parceria 2027</b><small>Por que seguir juntos</small></span><span class="ar">→</span></button></div>
   </section>
 
   <!-- 02 PONTO DE PARTIDA -->
@@ -989,6 +1046,7 @@ h2 em,h1 em{font-style:italic;font-weight:300;color:var(--gold)}
 
 <div id="wipe"><i></i><i></i><i></i></div>
 <nav id="dots"></nav>
+<div id="tools"><button id="bSum" type="button" aria-label="Abrir sumário"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Sumário</button><button id="bPdf" type="button" aria-label="Baixar apresentação em PDF"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>Baixar PDF</button></div>
 
 <script>
 (()=>{
@@ -1106,8 +1164,84 @@ function frame(){T+=.0035;
   requestAnimationFrame(frame)}
 requestAnimationFrame(frame);
 
+
+/* alinhamento: mesmas alturas para títulos e rótulos dentro de cada grupo de cartões */
+
+/* distribui o conteúdo logo abaixo do título e ocupa o espaço livre */
+function layoutSlides(){
+  const CONTENT='.r-obj,.kpi,.yr,.dl,.bk,.mix,.topics,.ig,.ga,.pg,.md,.ops,.gmn,.lr,.sr,.nx,.why,.sm-grid';
+  const STRETCH=['r-obj','kpi','dl','bk','ig','md','ops','gmn','lr','sr','nx','sm-grid','pg','ga'];
+  slides.forEach(s=>{
+    if(s.id==='s1')return;
+    const head=s.querySelector(':scope > .pad, :scope > .wrap');if(!head)return;
+    const last=[...head.children].filter(e=>e.offsetHeight>0).pop();
+    const hb=head.offsetTop+last.offsetTop+last.offsetHeight;
+    const els=[...s.querySelectorAll(':scope > *')].filter(e=>e.matches(CONTENT));if(!els.length)return;
+    const T=Math.round(hb+(s.id==='sz'?70:62));
+    const note=s.querySelector(':scope > .note, :scope > .quote');
+    const tick=s.querySelector(':scope > .ticker');
+    const src=s.querySelector(':scope > .src');const B=note?note.offsetTop-34:(tick?tick.offsetTop-30:(src?src.offsetTop-40:960));
+    els.forEach(e=>{e.style.top=T+'px';e.style.height=''});
+    const avail=B-T;
+    els.forEach(e=>{
+      const h=e.offsetHeight,extra=avail-h;
+      if(extra>0&&STRETCH.some(c=>e.classList.contains(c))){
+        e.style.height=(h+extra*(e.classList.contains('sm-grid')||e.classList.contains('ga')||e.classList.contains('pg')||e.classList.contains('md')||e.classList.contains('gmn')||e.classList.contains('dl')||e.classList.contains('ops')?1:.45))+'px';
+        if(getComputedStyle(e).display.includes('grid'))e.style.alignContent='stretch';
+      } else if(extra>0&&e.classList.contains('yr')){e.style.top=(T+extra*.4)+'px'}
+      else if(extra>0&&(e.classList.contains('mix')||e.classList.contains('topics'))){e.style.top=(T+extra*.5)+'px'}
+      else if(extra>0&&e.classList.contains('why')){e.style.top=(T+extra*.5)+'px'}
+    });
+  });
+}
+function equalize(){
+  const groups=['.r-obj','.kpi','.dl','.ops','.lr','.sr','.nx','.why','.ig','.camp','.md .dez .g','.ga'];
+  const parts=['small','b.lbl','.tag','h3','h4','.v','.hd'];
+  groups.forEach(g=>document.querySelectorAll(g).forEach(box=>{
+    const cards=[...box.children];
+    parts.forEach(sel=>{
+      const els=cards.map(c=>c.querySelector(':scope '+sel)).filter(Boolean);
+      if(els.length<2)return;
+      els.forEach(e=>e.style.minHeight='');
+      const m=Math.max(...els.map(e=>e.getBoundingClientRect().height/(e.closest('#stage')?curScale():1)));
+      els.forEach(e=>{e.style.minHeight=m+'px';if(getComputedStyle(e).display==='inline')e.style.display='inline-block'});
+    });
+  }));
+}
+function curScale(){const r=stage.getBoundingClientRect();return r.width/1920}
+
+/* estado final de cada slide, usado no PDF */
+function finalize(s){
+  s.classList.add('in');
+  s.querySelectorAll('.count').forEach(c=>{const to=+c.dataset.to,dec=+(c.dataset.dec||0);c.textContent=to.toLocaleString('pt-BR',{minimumFractionDigits:dec,maximumFractionDigits:dec})});
+  s.querySelectorAll('.pg .bar i,.gmn .stk i').forEach(m=>m.style.width=m.dataset.w+'%');
+  s.querySelectorAll('.budget i,.meter i').forEach(m=>m.style.width=m.dataset.w);
+  s.querySelectorAll('.yr .fill,.tl .fill').forEach(f=>f.style.width='100%');
+  const C2=2*Math.PI*80;s.querySelectorAll('.seg').forEach(g=>{g.style.strokeDasharray=`${g.dataset.p/100*C2-2} ${C2}`;g.style.strokeDashoffset=-(g.dataset.o/100*C2)});
+}
+function prepPrint(){
+  clearT();
+  slides.forEach((s,i)=>{finalize(s);
+    if(s.id!=='s1'&&s.id!=='sz'&&!s.querySelector('.phud')){const h=hud.cloneNode(true);h.removeAttribute('id');h.className='phud'+(s.dataset.theme==='dark'?' dark':'');
+      h.style.color=s.dataset.theme==='dark'?'#FAF7F0':'#0D1C2B';
+      h.querySelector('#rollIn')&&(h.querySelector('#rollIn').id='',h.querySelector('.roll span').textContent=String(i+1).padStart(2,'0'));
+      const pg=h.querySelector('#prog');if(pg){pg.id='';pg.style.cssText='position:absolute;left:130px;bottom:69px;height:3px;background:#C5A364;width:'+((i+1)/N*1660)+'px'}
+      h.querySelectorAll('.brand,.pnum').forEach(e=>e.style.color='inherit');
+      s.appendChild(h)}});
+}
+function unprep(){document.querySelectorAll('.phud').forEach(e=>e.remove());if(cur>=0){const c=cur;cur=-1;show(c)}}
+window.__prepPrint=prepPrint;
+addEventListener('beforeprint',prepPrint);addEventListener('afterprint',unprep);
+
+document.querySelectorAll('.sm-i').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();go(+b.dataset.go-1)}));
+document.getElementById('bSum').onclick=e=>{e.stopPropagation();go(1)};
+document.getElementById('bPdf').onclick=async e=>{e.stopPropagation();
+  const name='DrAndreLage_Relatorio2026_ProximoCiclo.pdf';
+  try{const r=await fetch('proximociclo2027.pdf',{method:'HEAD'});if(r.ok){const a=document.createElement('a');a.href='proximociclo2027.pdf';a.download=name;document.body.appendChild(a);a.click();a.remove();return}}catch(_){}
+  window.print()};
+
 let h=NaN;try{h=parseInt(location.hash.slice(1))}catch(e){}
-const start=()=>show(h>=1&&h<=N?h-1:0);
+const start=()=>{equalize();layoutSlides();show(h>=1&&h<=N?h-1:0)};
 (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(start);
 setTimeout(()=>{if(cur<0)start()},1500);
 })();
