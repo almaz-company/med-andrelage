@@ -609,6 +609,17 @@ h2 em,h1 em{font-style:italic;font-weight:300;color:var(--gold)}
 
 .gmn .gg b.pend{font-size:20px;font-weight:600;color:var(--gold3);letter-spacing:.06em;padding:8px 0}
 
+.gmn{border-style:solid!important;background:#fff!important;border-color:var(--sand)!important}
+.gmn h3 .count{color:var(--gold)}
+.gmn .city{margin-top:20px}
+.gmn .ch{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
+.gmn .ch b{font-size:19px;font-weight:600}
+.gmn .ch>span{font-size:34px;font-weight:600;letter-spacing:-.02em}
+.gmn .stk{display:flex;height:16px;border-radius:8px;overflow:hidden;background:var(--sand2)}
+.gmn .stk i{display:block;height:100%;width:0;transition:width 1.4s var(--expo)}
+.gmn .lgd{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;margin-top:16px;font-size:13.5px;color:var(--slate)}
+.gmn .lgd i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:7px;vertical-align:0}
+.gmn p b{color:var(--navy)}
 </style>
 </head>
 <body>
@@ -889,15 +900,14 @@ h2 em,h1 em{font-style:italic;font-weight:300;color:var(--gold)}
       <div class="o" data-a="up" style="--d:1s"><small>SETEMBRO</small><h4>SP e Florianópolis atualizados</h4><p>Logos, fotos e endereços revisados nos dois perfis do Google.</p></div>
     </div>
     <div class="gmn" data-a="right" style="--d:.7s">
-      <small>GOOGLE MEU NEGÓCIO · 2026</small>
-      <h3>Números dos dois perfis</h3>
-      <div class="gg">
-        <div><b class="pend">A INCLUIR</b><span>visualizações do perfil</span></div>
-        <div><b class="pend">A INCLUIR</b><span>cliques para ligar</span></div>
-        <div><b class="pend">A INCLUIR</b><span>pedidos de rota</span></div>
-        <div><b class="pend">A INCLUIR</b><span>avaliações novas</span></div>
-      </div>
-      <p>Dados em atualização. Os números entram nesta página assim que o acesso à conta for restabelecido.</p>
+      <small>GOOGLE MEU NEGÓCIO · ÚLTIMOS 6 MESES</small>
+      <h3><span class="count" data-to="1783">0</span> pessoas viram os dois perfis</h3>
+      <div class="city"><div class="ch"><b>São Paulo</b><span><span class="count" data-to="1379">0</span></span></div>
+        <div class="stk"><i data-w="58" style="background:#0D1C2B"></i><i data-w="22" style="background:#8B7C66"></i><i data-w="11" style="background:#C5A364"></i><i data-w="8" style="background:#D9CCB8"></i></div></div>
+      <div class="city"><div class="ch"><b>Florianópolis</b><span><span class="count" data-to="404">0</span></span></div>
+        <div class="stk"><i data-w="30" style="background:#0D1C2B"></i><i data-w="23" style="background:#8B7C66"></i><i data-w="28" style="background:#C5A364"></i><i data-w="19" style="background:#D9CCB8"></i></div></div>
+      <div class="lgd"><span><i style="background:#0D1C2B"></i>Pesquisa no celular</span><span><i style="background:#8B7C66"></i>Pesquisa no computador</span><span><i style="background:#C5A364"></i>Maps no celular</span><span><i style="background:#D9CCB8"></i>Maps no computador</span></div>
+      <p>Em São Paulo, <b>80%</b> chegam pela Pesquisa Google. Em Florianópolis, perfil criado em junho, <b>47%</b> chegam pelo Google Maps.</p>
     </div>
   </section>
 
@@ -972,7 +982,7 @@ h2 em,h1 em{font-style:italic;font-weight:300;color:var(--gold)}
       <div class="w2" data-a="flip" style="--d:1.1s;--i:2"><small>MEDIÇÃO</small><p>Origem e desistência registradas pela secretária desde novembro.</p></div>
       <div class="w2" data-a="flip" style="--d:1.25s;--i:3"><small>PRÓXIMO PASSO</small><p>Google Ads e reativação de pacientes começam em janeiro.</p></div>
     </div>
-    <div class="src" data-a="fade" style="--d:1.8s">Fontes: Asana AlmazMED, anotações das reuniões gravadas (mar a nov), Meta Business Suite e Gerenciador de Anúncios, Google Analytics 4. Período: 1º de janeiro a 14 de dezembro de 2026.</div>
+    <div class="src" data-a="fade" style="--d:1.8s">Fontes: Asana AlmazMED, anotações das reuniões gravadas (mar a nov), Meta Business Suite e Gerenciador de Anúncios, Google Analytics 4, Perfil da Empresa no Google (últimos 6 meses). Período: 1º de janeiro a 14 de dezembro de 2026.</div>
     <div class="giant logo" data-a="right" style="--d:1.5s" role="img" aria-label="AlmazMED"></div>
   </section>
 </div>
@@ -1015,6 +1025,7 @@ function enter(s){
   s.querySelectorAll('.count').forEach(c=>{const h=c.closest('[data-a]');const d=h?parseFloat(getComputedStyle(h).getPropertyValue('--d'))||0:0;countUp(c,d*1000+250)});
   s.querySelectorAll('.meter i').forEach(m=>{m.style.width='0';timers.push(setTimeout(()=>m.style.width=m.dataset.w,60))});
   s.querySelectorAll('.pg .bar i').forEach((m,k)=>{m.style.width='0';timers.push(setTimeout(()=>m.style.width=m.dataset.w+'%',800+k*90))});
+  s.querySelectorAll('.gmn .stk i').forEach((m,k)=>{m.style.width='0';timers.push(setTimeout(()=>m.style.width=m.dataset.w+'%',900+k*120))});
   s.querySelectorAll('.budget i').forEach(m=>{m.style.width='0';timers.push(setTimeout(()=>m.style.width=m.dataset.w,60))});
   const C2=2*Math.PI*80;
   s.querySelectorAll('.seg').forEach(g=>{g.style.strokeDasharray=`0 ${C2}`;g.style.strokeDashoffset=-(g.dataset.o/100*C2);
