@@ -622,7 +622,7 @@ h2 em,h1 em{font-style:italic;font-weight:300;color:var(--gold)}
 .gmn p b{color:var(--navy)}
 
 /* sumário */
-.sm-grid{position:absolute;left:130px;right:130px;top:330px;display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:column;grid-template-rows:repeat(7,1fr);gap:12px 40px;height:620px}
+.sm-grid{position:absolute;left:130px;right:130px;top:330px;display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:column;grid-template-rows:repeat(8,1fr);gap:12px 40px;height:620px}
 .sm-i{all:unset;cursor:pointer;display:grid;grid-template-columns:64px 1fr 40px;align-items:center;gap:14px;padding:0 22px;border-radius:16px;border:1px solid var(--sand);background:#fff;font-family:Poppins,sans-serif;color:var(--navy);transition:background .35s,transform .35s var(--expo),border-color .35s}
 .sm-i .n{font-size:30px;font-weight:200;color:var(--gold)}
 .sm-i .tx b{display:block;font-size:21px;font-weight:600}
@@ -673,6 +673,23 @@ body.dark #tools button:hover{background:var(--gold);color:var(--navy)}
 .yr .m .mo{left:0!important;transform:translateX(-50%);white-space:nowrap}
 .yr .m .c{left:-145px!important;width:290px!important;height:168px;display:flex;flex-direction:column}
 .yr .m .c::after{left:145px!important}
+.sc{position:absolute;left:130px;right:130px;top:430px;display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.scc{border-radius:26px;padding:34px 38px;background:#fff;border:1px solid var(--sand);display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.scc small{font-size:13px;letter-spacing:.24em;color:var(--gold);font-weight:600}
+.scc h3{font-size:32px;font-weight:600;margin-top:10px}
+.scg{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.scg div{padding:20px 22px;border-radius:16px;background:var(--paper);border:1px solid var(--sand)}
+.scg b{display:block;font-size:44px;font-weight:600;letter-spacing:-.02em;line-height:1.05}
+.scg span{display:block;font-size:16px;color:var(--slate);margin-top:6px}
+.scg b span.count{display:inline;font-size:inherit;color:inherit;margin:0}
+.scc.dk2{background:var(--navy);border-color:var(--navy);color:var(--cream)}
+.scc.dk2 .scg div{background:rgba(250,247,240,.07);border-color:rgba(250,247,240,.12)}
+.scc.dk2 .scg span{color:rgba(250,247,240,.7)}
+.scc.dk2 .scg b span.count{color:inherit}
+.topics .extra{grid-template-columns:1fr 1fr 1fr!important}
+.topics .extra p{font-size:16px!important}
+.lr{grid-template-columns:1fr 1fr}
+.lr .x{padding:28px 32px!important;min-height:0!important}
 </style>
 </head>
 <body>
@@ -756,7 +773,7 @@ body.dark #tools button:hover{background:var(--gold);color:var(--navy)}
       <span class="eyebrow" data-a="fade">Sumário</span>
       <h2 class="split" style="--base:.1s;margin-top:24px">O que você vai ver <em>neste relatório.</em></h2>
     </div>
-    <div class="sm-grid"><button class="sm-i" data-go="3" data-a="up" style="--d:0.35s"><span class="n">03</span><span class="tx"><b>Ponto de partida</b><small>Por que o Dr. André chamou a AlmazMED</small></span><span class="ar">→</span></button><button class="sm-i" data-go="4" data-a="up" style="--d:0.40s"><span class="n">04</span><span class="tx"><b>2026 em números</b><small>Os oito números do ano</small></span><span class="ar">→</span></button><button class="sm-i" data-go="5" data-a="up" style="--d:0.45s"><span class="n">05</span><span class="tx"><b>Linha do tempo</b><small>O que aconteceu mês a mês</small></span><span class="ar">→</span></button><button class="sm-i" data-go="6" data-a="up" style="--d:0.50s"><span class="n">06</span><span class="tx"><b>Marca</b><small>Identidade e método Orthobolics</small></span><span class="ar">→</span></button><button class="sm-i" data-go="7" data-a="up" style="--d:0.55s"><span class="n">07</span><span class="tx"><b>Conteúdo</b><small>109 conteúdos produzidos</small></span><span class="ar">→</span></button><button class="sm-i" data-go="8" data-a="up" style="--d:0.60s"><span class="n">08</span><span class="tx"><b>Instagram</b><small>Alcance, interações e pontos de atenção</small></span><span class="ar">→</span></button><button class="sm-i" data-go="9" data-a="up" style="--d:0.65s"><span class="n">09</span><span class="tx"><b>Site e blog</b><small>Visitas e páginas mais vistas</small></span><span class="ar">→</span></button><button class="sm-i" data-go="10" data-a="up" style="--d:0.70s"><span class="n">10</span><span class="tx"><b>Mídia paga</b><small>Campanhas de alcance de junho e dezembro</small></span><span class="ar">→</span></button><button class="sm-i" data-go="11" data-a="up" style="--d:0.75s"><span class="n">11</span><span class="tx"><b>Atendimento e Google</b><small>Registro de contatos e Google Meu Negócio</small></span><span class="ar">→</span></button><button class="sm-i" data-go="12" data-a="up" style="--d:0.80s"><span class="n">12</span><span class="tx"><b>Aprendizados</b><small>O que o ano nos mostrou</small></span><span class="ar">→</span></button><button class="sm-i" data-go="13" data-a="up" style="--d:0.85s"><span class="n">13</span><span class="tx"><b>Decisões das reuniões</b><small>O que já está combinado</small></span><span class="ar">→</span></button><button class="sm-i" data-go="14" data-a="up" style="--d:0.90s"><span class="n">14</span><span class="tx"><b>Próximos meses</b><small>Plano de janeiro a março de 2027</small></span><span class="ar">→</span></button><button class="sm-i" data-go="15" data-a="up" style="--d:0.95s"><span class="n">15</span><span class="tx"><b>Pautas planejadas</b><small>Calendário editorial até fevereiro</small></span><span class="ar">→</span></button><button class="sm-i" data-go="16" data-a="up" style="--d:1.00s"><span class="n">16</span><span class="tx"><b>Parceria 2027</b><small>Por que seguir juntos</small></span><span class="ar">→</span></button></div>
+    <div class="sm-grid"><button class="sm-i" data-go="3" data-a="up" style="--d:0.35s"><span class="n">03</span><span class="tx"><b>Ponto de partida</b><small>Por que o Dr. André chamou a AlmazMED</small></span><span class="ar">→</span></button><button class="sm-i" data-go="4" data-a="up" style="--d:0.40s"><span class="n">04</span><span class="tx"><b>2026 em números</b><small>Os oito números do ano</small></span><span class="ar">→</span></button><button class="sm-i" data-go="5" data-a="up" style="--d:0.45s"><span class="n">05</span><span class="tx"><b>Linha do tempo</b><small>O que aconteceu mês a mês</small></span><span class="ar">→</span></button><button class="sm-i" data-go="6" data-a="up" style="--d:0.50s"><span class="n">06</span><span class="tx"><b>Marca</b><small>Identidade e método Orthobolics</small></span><span class="ar">→</span></button><button class="sm-i" data-go="7" data-a="up" style="--d:0.55s"><span class="n">07</span><span class="tx"><b>Conteúdo</b><small>109 conteúdos e as gravações</small></span><span class="ar">→</span></button><button class="sm-i" data-go="8" data-a="up" style="--d:0.60s"><span class="n">08</span><span class="tx"><b>Instagram</b><small>Alcance, interações e pontos de atenção</small></span><span class="ar">→</span></button><button class="sm-i" data-go="9" data-a="up" style="--d:0.65s"><span class="n">09</span><span class="tx"><b>Site e blog</b><small>Visitas e páginas mais vistas</small></span><span class="ar">→</span></button><button class="sm-i" data-go="10" data-a="up" style="--d:0.70s"><span class="n">10</span><span class="tx"><b>Busca no Google</b><small>Instagram e site no Search Console</small></span><span class="ar">→</span></button><button class="sm-i" data-go="11" data-a="up" style="--d:0.75s"><span class="n">11</span><span class="tx"><b>Mídia paga</b><small>Campanhas de alcance de junho e dezembro</small></span><span class="ar">→</span></button><button class="sm-i" data-go="12" data-a="up" style="--d:0.80s"><span class="n">12</span><span class="tx"><b>Atendimento e Google</b><small>Registro de contatos e Google Meu Negócio</small></span><span class="ar">→</span></button><button class="sm-i" data-go="13" data-a="up" style="--d:0.85s"><span class="n">13</span><span class="tx"><b>Aprendizados</b><small>O que o ano nos mostrou</small></span><span class="ar">→</span></button><button class="sm-i" data-go="14" data-a="up" style="--d:0.90s"><span class="n">14</span><span class="tx"><b>Decisões das reuniões</b><small>O que já está combinado</small></span><span class="ar">→</span></button><button class="sm-i" data-go="15" data-a="up" style="--d:0.95s"><span class="n">15</span><span class="tx"><b>Próximos meses</b><small>Plano de janeiro a março de 2027</small></span><span class="ar">→</span></button><button class="sm-i" data-go="16" data-a="up" style="--d:1.00s"><span class="n">16</span><span class="tx"><b>Pautas planejadas</b><small>Calendário editorial até fevereiro</small></span><span class="ar">→</span></button><button class="sm-i" data-go="17" data-a="up" style="--d:1.05s"><span class="n">17</span><span class="tx"><b>Parceria 2027</b><small>Por que seguir juntos</small></span><span class="ar">→</span></button></div>
   </section>
 
   <!-- 02 PONTO DE PARTIDA -->
@@ -868,6 +885,7 @@ body.dark #tools button:hover{background:var(--gold);color:var(--navy)}
       <div class="extra">
         <div data-a="up" style="--d:1.2s"><b>BLOG</b><p>Três rodadas de artigos feitos a partir dos vídeos, para busca no Google e em ferramentas de IA.</p></div>
         <div data-a="up" style="--d:1.3s"><b>LINKEDIN</b><p>Posts do congresso, do evento e capa nova com a identidade aprovada.</p></div>
+        <div data-a="up" style="--d:1.4s"><b>GRAVAÇÕES</b><p>Consultório, centro cirúrgico e academia, com roteiro de 29 temas em setembro.</p></div>
       </div>
     </div>
     <div class="ticker"><div class="tr"><span>Se essa dor já te acorda à noite, não é mais muscular</span><span>Nem todo paciente que me procura precisa operar</span><span>A maior mentira sobre prótese de quadril</span><span>Sarcopenia começa antes dos 60</span><span>FAI: a lesão de quem mais se exercita</span><span>PRP no quadril: funciona ou não?</span><span>Células-tronco no quadril: a verdade</span><span>Fratura de quadril em idoso é emergência</span><span>Tênis após os 40: 91% das lesões são evitáveis</span><span>Você foi indicado para cirurgia de quadril? Antes de aceitar, leia isso</span><span>Coxartrose não avisa</span><span>Estalo no quadril</span><span>Quanto tempo dura a prótese?</span><span>Impacto femoroacetabular</span><span>Dor na lateral do quadril</span><span>A prótese pode quebrar?</span><span>O que é o Orthobolics e como ele trata o quadril</span><span>Artrose de quadril tem cura? O que fazer em cada fase</span><span>Leg press é seguro para quem tem artrose no quadril?</span><span>Dor na virilha: é hérnia ou é o quadril?</span><span>7 perguntas que todo paciente faz antes da prótese</span><span>Esteira faz mal para quem tem prótese?</span><span>Se essa dor já te acorda à noite, não é mais muscular</span><span>Nem todo paciente que me procura precisa operar</span><span>A maior mentira sobre prótese de quadril</span><span>Sarcopenia começa antes dos 60</span><span>FAI: a lesão de quem mais se exercita</span><span>PRP no quadril: funciona ou não?</span><span>Células-tronco no quadril: a verdade</span><span>Fratura de quadril em idoso é emergência</span><span>Tênis após os 40: 91% das lesões são evitáveis</span><span>Você foi indicado para cirurgia de quadril? Antes de aceitar, leia isso</span><span>Coxartrose não avisa</span><span>Estalo no quadril</span><span>Quanto tempo dura a prótese?</span><span>Impacto femoroacetabular</span><span>Dor na lateral do quadril</span><span>A prótese pode quebrar?</span><span>O que é o Orthobolics e como ele trata o quadril</span><span>Artrose de quadril tem cura? O que fazer em cada fase</span><span>Leg press é seguro para quem tem artrose no quadril?</span><span>Dor na virilha: é hérnia ou é o quadril?</span><span>7 perguntas que todo paciente faz antes da prótese</span><span>Esteira faz mal para quem tem prótese?</span></div></div>
@@ -914,6 +932,21 @@ body.dark #tools button:hover{background:var(--gold);color:var(--navy)}
     <div class="note" data-a="up" style="--d:1.2s"><span class="ic">i</span><span>As visitas começaram em outubro e tiveram o maior pico em dezembro, junto com a campanha. As 27 visitas à página não encontrada mostram links antigos que vamos corrigir em janeiro.</span></div>
   </section>
 
+  <!-- BUSCA GOOGLE -->
+  <section class="slide" id="sgoo" data-theme="light" data-mode="rise" data-label="Busca no Google">
+    <div class="pad">
+      <span class="eyebrow" data-a="fade">Google Search Console · 13/09 a 24/11</span>
+      <h2 class="split" style="--base:.15s;margin-top:24px">Como o Dr. André aparece <em>na busca do Google.</em></h2>
+    </div>
+    <div class="sc">
+      <div class="scc" data-a="up" style="--d:.5s"><div class="sch"><small>PERFIL NO INSTAGRAM</small><h3>Mais visibilidade</h3></div>
+        <div class="scg"><div><b><span class="count" data-to="5010">0</span></b><span>vezes que apareceu na busca</span></div><div><b><span class="count" data-to="92">0</span></b><span>cliques</span></div><div><b><span class="count" data-to="1.8" data-dec="1">0</span>%</b><span>de quem viu clicou</span></div><div><b><span class="count" data-to="7.7" data-dec="1">0</span></b><span>posição média, na primeira página</span></div></div></div>
+      <div class="scc dk2" data-a="up" style="--d:.65s"><div class="sch"><small>SITE ANDRELAGEORTHOBOLICS.COM.BR</small><h3>Mais interesse de quem vê</h3></div>
+        <div class="scg"><div><b><span class="count" data-to="1510">0</span></b><span>vezes que apareceu na busca</span></div><div><b><span class="count" data-to="62">0</span></b><span>cliques</span></div><div><b><span class="count" data-to="4.1" data-dec="1">0</span>%</b><span>de quem viu clicou</span></div><div><b><span class="count" data-to="10.5" data-dec="1">0</span></b><span>posição média, entre a 1ª e a 2ª página</span></div></div></div>
+    </div>
+    <div class="note" data-a="up" style="--d:1.1s"><span class="ic">i</span><span>O Instagram teve o pico de aparições em 16/11. No site, a proporção de cliques é mais que o dobro da do Instagram. Em 2027 vamos trabalhar conteúdo e palavras-chave do site para ele chegar à primeira página.</span></div>
+  </section>
+
   <!-- 09 MÍDIA -->
   <section class="slide" id="s9" data-theme="light" data-mode="funnel" data-label="Mídia paga">
     <div class="pad">
@@ -957,7 +990,7 @@ body.dark #tools button:hover{background:var(--gold);color:var(--navy)}
       <div class="o" data-a="up" style="--d:.5s"><small>MARÇO A JULHO</small><h4>Funil da clínica analisado duas vezes</h4><p>Em julho, 92% das conversões registradas vinham de indicação, sem registro de quem desistiu.</p></div>
       <div class="o" data-a="up" style="--d:.6s"><small>NOVEMBRO</small><h4>Secretária própria centraliza os contatos</h4><p>Luana passou a receber os leads de SP e Florianópolis e a combinar a agenda com a Enjoy.</p></div>
       <div class="o" data-a="up" style="--d:.7s"><small>DEZEMBRO</small><h4>Origem e desistência registradas</h4><p>Cada primeira consulta agora tem a origem anotada e cada perda tem o motivo.</p></div>
-      <div class="o" data-a="up" style="--d:.8s"><small>DEZEMBRO</small><h4>Avaliações no Google</h4><p>O link de avaliação vai para o paciente cerca de 1h20 depois da consulta.</p></div>
+      <div class="o" data-a="up" style="--d:.8s"><small>DEZEMBRO</small><h4>Avaliações no Google</h4><p>QR code e link de avaliação entregues em setembro. A secretária envia o link cerca de 1h20 depois da consulta.</p></div>
       <div class="o" data-a="up" style="--d:.9s"><small>JUNHO</small><h4>Perfil de Florianópolis criado</h4><p>Pacientes de Florianópolis caíam no atendimento de São Paulo. Agora cada cidade tem o próprio perfil.</p></div>
       <div class="o" data-a="up" style="--d:1s"><small>SETEMBRO</small><h4>SP e Florianópolis atualizados</h4><p>Logos, fotos e endereços revisados nos dois perfis do Google.</p></div>
     </div>
@@ -984,6 +1017,8 @@ body.dark #tools button:hover{background:var(--gold);color:var(--navy)}
       <div class="x" data-a="right" style="--d:.6s"><span class="n">02</span><div><h3>A indicação continua forte</h3><p>Em julho, <b>92%</b> das conversões registradas vinham de indicação. O digital precisa somar a esse canal, e a clínica já está pedindo indicações aos parceiros.</p></div></div>
       <div class="x" data-a="left" style="--d:.7s"><span class="n">03</span><div><h3>Sem registro, a campanha fica sem medida</h3><p>A clínica anotava só quem agendava. Desde novembro registramos <b>origem e motivo de desistência</b>, o que permite calcular o custo por consulta em 2027.</p></div></div>
       <div class="x" data-a="right" style="--d:.8s"><span class="n">04</span><div><h3>Constância depende de aprovação rápida</h3><p>Depois das pausas de abril e junho, combinamos em setembro que o conteúdo sem resposta em <b>48 horas</b> segue programado.</p></div></div>
+      <div class="x" data-a="left" style="--d:.9s"><span class="n">05</span><div><h3>Fotos reais passam mais confiança</h3><p>A pedido do Dr. André, em outubro trocamos as imagens geradas por IA pelo <b>banco de fotos dele</b>. As novas captações cobrem os ângulos que faltavam.</p></div></div>
+      <div class="x" data-a="right" style="--d:1s"><span class="n">06</span><div><h3>O texto técnico passa pelo Dr. André</h3><p>Ele revisa legendas sobre PRP, prótese e cartilagem, e pediu para evitar <b>estetoscópio</b> e imagens de outra articulação quando o tema é quadril.</p></div></div>
     </div>
   </section>
 
@@ -1044,7 +1079,7 @@ body.dark #tools button:hover{background:var(--gold);color:var(--navy)}
       <div class="w2" data-a="flip" style="--d:1.1s;--i:2"><small>MEDIÇÃO</small><p>Origem e desistência registradas pela secretária desde novembro.</p></div>
       <div class="w2" data-a="flip" style="--d:1.25s;--i:3"><small>PRÓXIMO PASSO</small><p>Google Ads e reativação de pacientes começam em janeiro.</p></div>
     </div>
-    <div class="src" data-a="fade" style="--d:1.8s">Fontes: Asana AlmazMED, anotações das reuniões gravadas (mar a nov), Meta Business Suite e Gerenciador de Anúncios, Google Analytics 4, Perfil da Empresa no Google (últimos 6 meses). Período: 1º de janeiro a 14 de dezembro de 2026.</div>
+    <div class="src" data-a="fade" style="--d:1.8s">Fontes: Asana AlmazMED, anotações das reuniões gravadas (mar a nov), grupo de WhatsApp do projeto, Google Search Console, Meta Business Suite e Gerenciador de Anúncios, Google Analytics 4, Perfil da Empresa no Google (últimos 6 meses). Período: 1º de janeiro a 14 de dezembro de 2026.</div>
     <div class="giant logo" data-a="right" style="--d:1.5s" role="img" aria-label="AlmazMED"></div>
   </section>
 </div>
@@ -1174,8 +1209,8 @@ requestAnimationFrame(frame);
 
 /* distribui o conteúdo logo abaixo do título e ocupa o espaço livre */
 function layoutSlides(){
-  const CONTENT='.r-obj,.kpi,.yr,.dl,.bk,.mix,.topics,.ig,.ga,.pg,.md,.ops,.gmn,.lr,.sr,.nx,.why,.sm-grid';
-  const STRETCH=['r-obj','kpi','dl','bk','ig','md','ops','gmn','lr','sr','nx','sm-grid','pg','ga'];
+  const CONTENT='.sc,.r-obj,.kpi,.yr,.dl,.bk,.mix,.topics,.ig,.ga,.pg,.md,.ops,.gmn,.lr,.sr,.nx,.why,.sm-grid';
+  const STRETCH=['sc','r-obj','kpi','dl','bk','ig','md','ops','gmn','lr','sr','nx','sm-grid','pg','ga'];
   slides.forEach(s=>{
     if(s.id==='s1')return;
     const head=s.querySelector(':scope > .pad, :scope > .wrap');if(!head)return;
@@ -1200,7 +1235,7 @@ function layoutSlides(){
   });
 }
 function equalize(){
-  const groups=['.r-obj','.kpi','.dl','.ops','.lr','.sr','.nx','.why','.ig','.camp','.md .dez .g','.ga'];
+  const groups=['.scc .scg','.sc','.r-obj','.kpi','.dl','.ops','.lr','.sr','.nx','.why','.ig','.camp','.md .dez .g','.ga'];
   const parts=['small','b.lbl','.tag','h3','h4','.v','.hd'];
   groups.forEach(g=>document.querySelectorAll(g).forEach(box=>{
     const cards=[...box.children];
