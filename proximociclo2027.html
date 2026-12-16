@@ -720,6 +720,20 @@ body.dark #tools button:hover{background:var(--gold);color:var(--navy)}
 .md .dez .adj li b{color:var(--cream);font-weight:600}
 .sm-grid{grid-template-rows:repeat(9,1fr)!important;height:660px!important;top:310px}
 .sm-i .tx b{font-size:20px}.sm-i .tx small{font-size:14px}
+
+/* sumário em sobreposição */
+#sumov{position:absolute;inset:0;z-index:50;background:rgba(250,247,240,.97);backdrop-filter:blur(8px);opacity:0;pointer-events:none;transition:opacity .45s var(--expo)}
+#sumov.on{opacity:1;pointer-events:auto}
+#sumov .sh{position:absolute;left:130px;right:130px;top:110px}
+#sumov .sh h2{font-size:84px;font-weight:600;letter-spacing:-.03em;line-height:1.05;margin-top:22px;color:var(--navy)}
+#sumov .sh h2 em{font-style:italic;font-weight:200;color:var(--gold)}
+#sumx{all:unset;cursor:pointer;position:absolute;right:0;top:0;width:64px;height:64px;border-radius:50%;border:1px solid var(--sand);display:grid;place-items:center;font-size:40px;font-weight:200;color:var(--navy);transition:all .3s}
+#sumx:hover{background:var(--navy);color:var(--cream)}
+#sumov .sm-grid{top:330px;height:640px!important;grid-template-rows:repeat(9,1fr)!important}
+#sumov .sm-i{opacity:0;transform:translateY(14px);transition:opacity .5s var(--expo),transform .5s var(--expo),background .3s,color .3s}
+#sumov.on .sm-i{opacity:1;transform:none}
+#sumov .sm-i.cur{border-color:var(--gold);box-shadow:inset 4px 0 0 var(--gold)}
+@media print{#sumov{display:none!important}}
 </style>
 </head>
 <body>
@@ -798,13 +812,7 @@ body.dark #tools button:hover{background:var(--gold);color:var(--navy)}
   </section>
 
   <!-- SUMÁRIO -->
-  <section class="slide" id="ssum" data-theme="light" data-mode="flow" data-label="Sumário">
-    <div class="pad">
-      <span class="eyebrow" data-a="fade">Sumário</span>
-      <h2 class="split" style="--base:.1s;margin-top:24px">O que você vai ver <em>neste relatório.</em></h2>
-    </div>
-    <div class="sm-grid"><button class="sm-i" data-go="3" data-a="up" style="--d:0.35s"><span class="n">03</span><span class="tx"><b>Ponto de partida</b><small>Por que o Dr. André chamou a AlmazMED</small></span><span class="ar">→</span></button><button class="sm-i" data-go="4" data-a="up" style="--d:0.39s"><span class="n">04</span><span class="tx"><b>2026 em números</b><small>Os oito números do ano</small></span><span class="ar">→</span></button><button class="sm-i" data-go="5" data-a="up" style="--d:0.43s"><span class="n">05</span><span class="tx"><b>Linha do tempo</b><small>O que aconteceu mês a mês</small></span><span class="ar">→</span></button><button class="sm-i" data-go="6" data-a="up" style="--d:0.47s"><span class="n">06</span><span class="tx"><b>Marca</b><small>Identidade e método Orthobolics</small></span><span class="ar">→</span></button><button class="sm-i" data-go="7" data-a="up" style="--d:0.51s"><span class="n">07</span><span class="tx"><b>Conteúdo</b><small>109 conteúdos e as gravações</small></span><span class="ar">→</span></button><button class="sm-i" data-go="8" data-a="up" style="--d:0.55s"><span class="n">08</span><span class="tx"><b>Instagram</b><small>Alcance, interações e pontos de atenção</small></span><span class="ar">→</span></button><button class="sm-i" data-go="9" data-a="up" style="--d:0.59s"><span class="n">09</span><span class="tx"><b>Site e blog</b><small>Visitas e páginas mais vistas</small></span><span class="ar">→</span></button><button class="sm-i" data-go="10" data-a="up" style="--d:0.63s"><span class="n">10</span><span class="tx"><b>Busca no Google</b><small>Instagram e site no Search Console</small></span><span class="ar">→</span></button><button class="sm-i" data-go="11" data-a="up" style="--d:0.67s"><span class="n">11</span><span class="tx"><b>Mídia paga</b><small>Junho, dezembro e o ajuste de 15/12</small></span><span class="ar">→</span></button><button class="sm-i" data-go="12" data-a="up" style="--d:0.71s"><span class="n">12</span><span class="tx"><b>Atendimento e Google</b><small>Registro de contatos e Google Meu Negócio</small></span><span class="ar">→</span></button><button class="sm-i" data-go="13" data-a="up" style="--d:0.75s"><span class="n">13</span><span class="tx"><b>Consultas do digital</b><small>O que falta medir e quando chega</small></span><span class="ar">→</span></button><button class="sm-i" data-go="14" data-a="up" style="--d:0.79s"><span class="n">14</span><span class="tx"><b>Aprendizados</b><small>O que o ano nos mostrou</small></span><span class="ar">→</span></button><button class="sm-i" data-go="15" data-a="up" style="--d:0.83s"><span class="n">15</span><span class="tx"><b>Decisões das reuniões</b><small>O que já está combinado</small></span><span class="ar">→</span></button><button class="sm-i" data-go="16" data-a="up" style="--d:0.87s"><span class="n">16</span><span class="tx"><b>Próximos meses</b><small>Plano de janeiro a março de 2027</small></span><span class="ar">→</span></button><button class="sm-i" data-go="17" data-a="up" style="--d:0.91s"><span class="n">17</span><span class="tx"><b>Investimento 2027</b><small>Verba recomendada e resultado esperado</small></span><span class="ar">→</span></button><button class="sm-i" data-go="18" data-a="up" style="--d:0.95s"><span class="n">18</span><span class="tx"><b>Pautas planejadas</b><small>Calendário editorial até fevereiro</small></span><span class="ar">→</span></button><button class="sm-i" data-go="19" data-a="up" style="--d:0.99s"><span class="n">19</span><span class="tx"><b>Parceria 2027</b><small>Por que seguir juntos</small></span><span class="ar">→</span></button></div>
-  </section>
+
 
   <!-- 02 PONTO DE PARTIDA -->
   <section class="slide dk" id="s2" data-theme="dark" data-mode="flow" data-label="Ponto de partida">
@@ -1151,6 +1159,10 @@ body.dark #tools button:hover{background:var(--gold);color:var(--navy)}
     <div class="src" data-a="fade" style="--d:1.8s">Fontes: Asana AlmazMED, anotações das reuniões gravadas (mar a nov), grupo de WhatsApp do projeto, Google Search Console, Meta Business Suite e Gerenciador de Anúncios, Google Analytics 4, Perfil da Empresa no Google (últimos 6 meses). Período: 1º de janeiro a 14 de dezembro de 2026.</div>
     <div class="giant logo" data-a="right" style="--d:1.5s" role="img" aria-label="AlmazMED"></div>
   </section>
+  <div id="sumov" aria-hidden="true">
+    <div class="sh"><span class="eyebrow">Sumário</span><h2>O que você vai ver <em>neste relatório.</em></h2><button id="sumx" type="button" aria-label="Fechar sumário">×</button></div>
+    <div class="sm-grid"><button class="sm-i" data-go="2"><span class="n">02</span><span class="tx"><b>Ponto de partida</b><small>Por que o Dr. André chamou a AlmazMED</small></span><span class="ar">→</span></button><button class="sm-i" data-go="3"><span class="n">03</span><span class="tx"><b>2026 em números</b><small>Os oito números do ano</small></span><span class="ar">→</span></button><button class="sm-i" data-go="4"><span class="n">04</span><span class="tx"><b>Linha do tempo</b><small>O que aconteceu mês a mês</small></span><span class="ar">→</span></button><button class="sm-i" data-go="5"><span class="n">05</span><span class="tx"><b>Marca</b><small>Identidade e método Orthobolics</small></span><span class="ar">→</span></button><button class="sm-i" data-go="6"><span class="n">06</span><span class="tx"><b>Conteúdo</b><small>109 conteúdos e as gravações</small></span><span class="ar">→</span></button><button class="sm-i" data-go="7"><span class="n">07</span><span class="tx"><b>Instagram</b><small>Alcance, interações e pontos de atenção</small></span><span class="ar">→</span></button><button class="sm-i" data-go="8"><span class="n">08</span><span class="tx"><b>Site e blog</b><small>Visitas e páginas mais vistas</small></span><span class="ar">→</span></button><button class="sm-i" data-go="9"><span class="n">09</span><span class="tx"><b>Busca no Google</b><small>Instagram e site no Search Console</small></span><span class="ar">→</span></button><button class="sm-i" data-go="10"><span class="n">10</span><span class="tx"><b>Mídia paga</b><small>Junho, dezembro e o ajuste de 15/12</small></span><span class="ar">→</span></button><button class="sm-i" data-go="11"><span class="n">11</span><span class="tx"><b>Atendimento e Google</b><small>Registro de contatos e Google Meu Negócio</small></span><span class="ar">→</span></button><button class="sm-i" data-go="12"><span class="n">12</span><span class="tx"><b>Consultas do digital</b><small>O que falta medir e quando chega</small></span><span class="ar">→</span></button><button class="sm-i" data-go="13"><span class="n">13</span><span class="tx"><b>Aprendizados</b><small>O que o ano nos mostrou</small></span><span class="ar">→</span></button><button class="sm-i" data-go="14"><span class="n">14</span><span class="tx"><b>Decisões das reuniões</b><small>O que já está combinado</small></span><span class="ar">→</span></button><button class="sm-i" data-go="15"><span class="n">15</span><span class="tx"><b>Próximos meses</b><small>Plano de janeiro a março de 2027</small></span><span class="ar">→</span></button><button class="sm-i" data-go="16"><span class="n">16</span><span class="tx"><b>Investimento 2027</b><small>Verba recomendada e resultado esperado</small></span><span class="ar">→</span></button><button class="sm-i" data-go="17"><span class="n">17</span><span class="tx"><b>Pautas planejadas</b><small>Calendário editorial até fevereiro</small></span><span class="ar">→</span></button><button class="sm-i" data-go="18"><span class="n">18</span><span class="tx"><b>Parceria 2027</b><small>Por que seguir juntos</small></span><span class="ar">→</span></button></div>
+  </div>
 </div>
 
 <div id="wipe"><i></i><i></i><i></i></div>
@@ -1278,7 +1290,7 @@ requestAnimationFrame(frame);
 
 /* distribui o conteúdo logo abaixo do título e ocupa o espaço livre */
 function layoutSlides(){
-  const CONTENT='.sc,.r-obj,.kpi,.yr,.dl,.bk,.mix,.topics,.ig,.ga,.pg,.md,.ops,.gmn,.lr,.sr,.nx,.why,.sm-grid,.inv';
+  const CONTENT='.sc,.r-obj,.kpi,.yr,.dl,.bk,.mix,.topics,.ig,.ga,.pg,.md,.ops,.gmn,.lr,.sr,.nx,.why,.inv';
   const STRETCH=['sc','r-obj','kpi','dl','bk','ig','md','ops','gmn','lr','sr','nx','sm-grid','pg','ga','inv'];
   slides.forEach(s=>{
     if(s.id==='s1')return;
@@ -1342,8 +1354,14 @@ function unprep(){document.querySelectorAll('.phud').forEach(e=>e.remove());if(c
 window.__prepPrint=prepPrint;
 addEventListener('beforeprint',prepPrint);addEventListener('afterprint',unprep);
 
-document.querySelectorAll('.sm-i').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();go(+b.dataset.go-1)}));
-document.getElementById('bSum').onclick=e=>{e.stopPropagation();go(1)};
+const sumov=document.getElementById('sumov');
+function sumT(v){const on=v===undefined?!sumov.classList.contains('on'):v;sumov.classList.toggle('on',on);sumov.setAttribute('aria-hidden',!on);
+  sumov.querySelectorAll('.sm-i').forEach((b,k)=>{b.style.transitionDelay=on?(k*.025)+'s,'+(k*.025)+'s,0s,0s':'0s';b.classList.toggle('cur',+b.dataset.go-1===cur)})}
+['click','wheel','touchstart','touchend'].forEach(t=>sumov.addEventListener(t,e=>e.stopPropagation(),{passive:true}));
+document.querySelectorAll('#sumov .sm-i').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();sumT(false);go(+b.dataset.go-1)}));
+document.getElementById('sumx').onclick=e=>{e.stopPropagation();sumT(false)};
+document.getElementById('bSum').onclick=e=>{e.stopPropagation();sumT()};
+addEventListener('keydown',e=>{if(!sumov.classList.contains('on'))return;if(e.key==='Escape')sumT(false);e.stopImmediatePropagation()},true);
 document.getElementById('bPdf').onclick=async e=>{e.stopPropagation();
   const name='DrAndreLage_Relatorio2026_ProximoCiclo.pdf';
   try{const r=await fetch('proximociclo2027.pdf',{method:'HEAD'});if(r.ok){const a=document.createElement('a');a.href='proximociclo2027.pdf';a.download=name;document.body.appendChild(a);a.click();a.remove();return}}catch(_){}
